@@ -1,0 +1,5 @@
+{
+  "name": "GeoBlock Analyzer AI",
+  "description": "Una herramienta de análisis de modelos de bloques geológicos que calcula reservas, leyes medias y utiliza Gemini AI para generar informes geológicos basados en datos de bloques.",
+  "requestFramePermissions": []
+}
